@@ -4,7 +4,7 @@ Welcome to the digital report and project documentation for the **Riverton Parki
 
 This website serves as our final Major Research Project (MRP) submission. It outlines how our team tackled the inefficiencies of the city's legacy parking infrastructure by implementing a Centralized Integrated Parking System (CIPS).
 
-## 🚀 How to View the Website
+##  How to View the Website
 
 This is a simple static website, meaning you do not need to install any complex software or run any special servers to view it. 
 
@@ -24,10 +24,10 @@ Follow these easy steps to open the website on your own computer:
 
 The website will automatically open in your default web browser (like Google Chrome, Safari, or Microsoft Edge)!
 
-## 🛠️ Project Files
+##  Project Files
 * `index.html`: The main structure and content of the website.
 * `styles.css`: The styling that makes the website look modern and clean.
 * `script.js`: The code that powers the interactive charts and animations.
 
-## 📊 A Note on Dashboards
+##  A Note on Dashboards
 *Please note that this website embeds live, interactive Looker Studio dashboards. You will need an active internet connection to load and view the analytics charts embedded inside the website.*
