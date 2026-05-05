@@ -121,20 +121,20 @@
     </div>
     <div class="grid grid-3">
       <div class="glass-card" style="text-align: center;">
-        <h3 class="gradient-text" style="font-size: 3rem; margin-bottom: 0;">36.89%</h3>
-        <p>Dispute Resolution Success</p>
-        <p style="font-size: 0.8rem;">Resolution success rate for the 182 wrongful citations (out of 400) in the legacy
-          system.</p>
+        <h3 class="gradient-text" style="font-size: 3rem; margin-bottom: 0;">168.24 hrs</h3>
+        <p>Average Permit Processing Time</p>
+        <p style="font-size: 0.8rem;">This is the time it takes for a permit to be processed in the legacy system</p>
       </div>
       <div class="glass-card" style="text-align: center;">
-        <h3 class="gradient-text" style="font-size: 3rem; margin-bottom: 0;">94.75%</h3>
-        <p>New Citation Accuracy</p>
-        <p style="font-size: 0.8rem;">Accuracy surged from 54.5% to 94.75% after eliminating data sync errors.</p>
+        <h3 class="gradient-text" style="font-size: 3rem; margin-bottom: 0;">45.5 %</h3>
+        <p>Percentage of Wrongful Citations</p>
+        <p style="font-size: 0.8rem;">This is the percentage of incorrect citations that were issued in the legacy
+          system</p>
       </div>
       <div class="glass-card" style="text-align: center;">
-        <h3 class="gradient-text" style="font-size: 3rem; margin-bottom: 0;">Seasonal</h3>
-        <p>Citation Peaks</p>
-        <p style="font-size: 0.8rem;">Volumes peaked during March, June (spring cleaning), and December (holidays).</p>
+        <h3 class="gradient-text" style="font-size: 3rem; margin-bottom: 0;">231.01 hrs</h3>
+        <p>Avg Dispute Resolution Time</p>
+        <p style="font-size: 0.8rem;">This is the average time it took to resolve a dispute in the legacy system</p>
       </div>
     </div>
   </section>
@@ -240,32 +240,10 @@
       <p>The Centralized Integrated Parking System (CIPS) utilizes a modern, 4-tier cloud-native architecture mapped via
         TOGAF ADM. It replaces localized, siloed servers with a unified infrastructure.</p>
 
-      <div class="mermaid"
+      <div
         style="margin-top: 2rem; text-align: center; background: rgba(0,0,0,0.3); border-radius: 8px; padding: 1rem;">
-        graph TD
-        subgraph Presentation Layer
-        CP[Citizen Portal Web]
-        EA[Enforcement Mobile App]
-        AD[Admin Dashboard]
-        end
-        subgraph Application Layer
-        AG[API Gateway]
-        PM[Permit Service Node.js]
-        CM[Citation Service Node.js]
-        end
-        subgraph Data Layer
-        DB[(Centralized SQL Database)]
-        WH[(Analytics Warehouse)]
-        end
-
-        CP --> AG
-        EA --> AG
-        AD --> AG
-        AG --> PM
-        AG --> CM
-        PM --> DB
-        CM --> DB
-        DB --> WH
+        <img src="enterprise-architecture.png" alt="Enterprise Architecture Diagram"
+          style="max-width: 100%; height: auto; border-radius: 4px;">
       </div>
     </div>
 
